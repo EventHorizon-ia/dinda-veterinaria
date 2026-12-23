@@ -1,0 +1,9 @@
+# Dinda Clínica Veterinária e PetShop — site demonstrativo
+# Desenvolvido por EventHorizon
+#
+# Substitua pelo domínio definitivo após publicar e, se quiser, descomente a linha do sitemap.
+
+User-agent: *
+Allow: /
+
+# Sitemap: https://www.seudominio.com.br/sitemap.xml
